@@ -1,9 +1,9 @@
 {
-    "versionCode":  45,
-    "versionName":  "2.5.0",
-    "apkFileName":  "ShopeeLiveAutoXu_v2.5.0.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.0/ShopeeLiveAutoXu_v2.5.0.apk",
-    "sha256":  "767408be58a36bc46216daae6b3c5035474bf812293bb01ddb96020c35176fc0",
+    "versionCode":  46,
+    "versionName":  "2.5.1",
+    "apkFileName":  "ShopeeLiveAutoXu_v2.5.1.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.1/ShopeeLiveAutoXu_v2.5.1.apk",
+    "sha256":  "35f2f499a061c0b7aef4acdd85412efe884b836523859b6f6a9778c2a9d6fa0c",
     "sizeBytes":  74296,
-    "changelog":  "v2.5.0: (1) Tu dong can chinh ty le cham/vuot/nhan dien node theo moi kich co, DPI, tai tho \u0026 thanh phim ao man hinh (khong con hardcode MIX 3); (2) Them tinh nang tu cap nhat qua GitHub Releases kem kiem tra SHA-256; (3) Bat Toast \u0027Cham lan nua de thoat\u0027 \u0026 sua loi \u0027Tai lai\u0027 khi mang kem."
+    "changelog":  "v2.5.1: (1) Ghi nho toan bo nhiem vu da lam trong ngay (bao gom ca Diem danh Video, thoi gian cho bang Xu \u0026 kiem tra PHAN THUONG) de khi tat/bat app khong quet lai tu dau; (2) Bo qua cuon 6 luot khi da xong het NV hoac chi con cho 1CLICK 5 phut; (3) Hien danh sach trang thai NV hom nay ngay tren man hinh chinh; (4) Sua nhan dien thanh dieu huong cu chi MIUI \u0026 tu nap TYPE_NOTIFICATION_STATE_CHANGED sau khi cap nhat."
 }
