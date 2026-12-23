@@ -1,0 +1,9 @@
+{
+    "versionCode":  45,
+    "versionName":  "2.5.0",
+    "apkFileName":  "ShopeeLiveAutoXu_v2.5.0.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.0/ShopeeLiveAutoXu_v2.5.0.apk",
+    "sha256":  "767408be58a36bc46216daae6b3c5035474bf812293bb01ddb96020c35176fc0",
+    "sizeBytes":  74296,
+    "changelog":  "v2.5.0: (1) Tu dong can chinh ty le cham/vuot/nhan dien node theo moi kich co, DPI, tai tho \u0026 thanh phim ao man hinh (khong con hardcode MIX 3); (2) Them tinh nang tu cap nhat qua GitHub Releases kem kiem tra SHA-256; (3) Bat Toast \u0027Cham lan nua de thoat\u0027 \u0026 sua loi \u0027Tai lai\u0027 khi mang kem."
+}
