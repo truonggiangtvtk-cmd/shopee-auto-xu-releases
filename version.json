@@ -1,9 +1,9 @@
 {
-    "versionCode":  49,
-    "versionName":  "2.5.4",
-    "apkFileName":  "ShopeeLiveAutoXu_v2.5.4.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.4/ShopeeLiveAutoXu_v2.5.4.apk",
-    "sha256":  "5ed52f8e412f34b868315f1917478985fa6d27f757355c88c2e7f60ef6091a7b",
+    "versionCode":  50,
+    "versionName":  "2.5.5",
+    "apkFileName":  "ShopeeLiveAutoXu_v2.5.5.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.5/ShopeeLiveAutoXu_v2.5.5.apk",
+    "sha256":  "7b5d62e69e3a2da3f2cfb428973a6e26e67fb8c56acd93147ce7ade5e92c2e40",
     "sizeBytes":  78393,
-    "changelog":  "v2.5.4: (1) Dua canh bao \u0027Cham lan nua de thoat\u0027 len truoc PRIORITY 3 va chan bam Back nham tren Video/Live khi hien the san pham noi (sua triet de loi suyt thoat Shopee luc 08:01); (2) Tu bam bieu tuong \u00271 CLICK NHAN QUA NGAY\u0027 tren bang Uu dai Shopee Xu de lam not cac luot 1CLICK con lai; (3) Mo rong nhan dien \u0027Luot SP 30s\u0027 va tu tang cooldown 30 phut neu khong co banner sau 2 lan quet (tranh giat khoi Video moi 5 phut)."
+    "changelog":  "v2.5.5: (1) Tu dong bam \u0027Da hieu\u0027 dong popup chuoi ngay \u0027So ngay lien tiep / Ky luc cua ban\u0027 tren trang 1 CLICK NHAN QUA NGAY; (2) Sua loi bam nham thanh tieu de \u00271 CLICK NHAN QUA NGAY\u0027 (y=175) khi da o trong trang 1CLICK (gio chi nhan dien bieu tuong o vung noi dung duoi 18% man hinh)."
 }
