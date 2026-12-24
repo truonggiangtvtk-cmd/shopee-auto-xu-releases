@@ -1,9 +1,9 @@
 {
-    "versionCode":  50,
-    "versionName":  "2.5.5",
-    "apkFileName":  "ShopeeLiveAutoXu_v2.5.5.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.5/ShopeeLiveAutoXu_v2.5.5.apk",
-    "sha256":  "7b5d62e69e3a2da3f2cfb428973a6e26e67fb8c56acd93147ce7ade5e92c2e40",
-    "sizeBytes":  78393,
-    "changelog":  "v2.5.5: (1) Tu dong bam \u0027Da hieu\u0027 dong popup chuoi ngay \u0027So ngay lien tiep / Ky luc cua ban\u0027 tren trang 1 CLICK NHAN QUA NGAY; (2) Sua loi bam nham thanh tieu de \u00271 CLICK NHAN QUA NGAY\u0027 (y=175) khi da o trong trang 1CLICK (gio chi nhan dien bieu tuong o vung noi dung duoi 18% man hinh)."
+    "versionCode":  51,
+    "versionName":  "2.5.6",
+    "apkFileName":  "ShopeeLiveAutoXu_v2.5.6.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.6/ShopeeLiveAutoXu_v2.5.6.apk",
+    "sha256":  "16eba2be522bbd031342053bb82c6ff34f67af747a178a91e640947898339477",
+    "sizeBytes":  78391,
+    "changelog":  "v2.5.6: Reset bo dem cuon (boardScrollCount) khi mo trang \u00271 CLICK NHAN QUA NGAY\u0027 de quet du trang 1CLICK thay vi thoat som, kem log chan doan chi tiet trang 1CLICK."
 }
