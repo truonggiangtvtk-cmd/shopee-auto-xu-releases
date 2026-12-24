@@ -1,9 +1,9 @@
 {
-    "versionCode":  46,
-    "versionName":  "2.5.1",
-    "apkFileName":  "ShopeeLiveAutoXu_v2.5.1.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.1/ShopeeLiveAutoXu_v2.5.1.apk",
-    "sha256":  "35f2f499a061c0b7aef4acdd85412efe884b836523859b6f6a9778c2a9d6fa0c",
-    "sizeBytes":  74296,
-    "changelog":  "v2.5.1: (1) Ghi nho toan bo nhiem vu da lam trong ngay (bao gom ca Diem danh Video, thoi gian cho bang Xu \u0026 kiem tra PHAN THUONG) de khi tat/bat app khong quet lai tu dau; (2) Bo qua cuon 6 luot khi da xong het NV hoac chi con cho 1CLICK 5 phut; (3) Hien danh sach trang thai NV hom nay ngay tren man hinh chinh; (4) Sua nhan dien thanh dieu huong cu chi MIUI \u0026 tu nap TYPE_NOTIFICATION_STATE_CHANGED sau khi cap nhat."
+    "versionCode":  48,
+    "versionName":  "2.5.3",
+    "apkFileName":  "ShopeeLiveAutoXu_v2.5.3.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.3/ShopeeLiveAutoXu_v2.5.3.apk",
+    "sha256":  "7c2d8bfdb5e4f08b142bc9e94c1f96b067fbb0deaf2d1e34db0e218c6340e415",
+    "sizeBytes":  78392,
+    "changelog":  "v2.5.3: (1) Tu dong phat hien va dong moi banner quang cao dang anh toan man hinh (ShopeeDrama, Voucher, ShopeeVIP, Flash Sale...) theo cau truc khung anh + nut X (duoi giua / goc tren phai), khong bam nham nut x mini o quang cao goc; (2) Sua loi vong lap vuot xuong khi gap Toast \u0027Cham lan nua de thoat\u0027 (gioi han toi da 2 lan vuot xuong, neu chua hien menu duoi thi tu mo thang trang chu Shopee)."
 }
