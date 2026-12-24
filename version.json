@@ -1,9 +1,9 @@
 {
-    "versionCode":  48,
-    "versionName":  "2.5.3",
-    "apkFileName":  "ShopeeLiveAutoXu_v2.5.3.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.3/ShopeeLiveAutoXu_v2.5.3.apk",
-    "sha256":  "7c2d8bfdb5e4f08b142bc9e94c1f96b067fbb0deaf2d1e34db0e218c6340e415",
-    "sizeBytes":  78392,
-    "changelog":  "v2.5.3: (1) Tu dong phat hien va dong moi banner quang cao dang anh toan man hinh (ShopeeDrama, Voucher, ShopeeVIP, Flash Sale...) theo cau truc khung anh + nut X (duoi giua / goc tren phai), khong bam nham nut x mini o quang cao goc; (2) Sua loi vong lap vuot xuong khi gap Toast \u0027Cham lan nua de thoat\u0027 (gioi han toi da 2 lan vuot xuong, neu chua hien menu duoi thi tu mo thang trang chu Shopee)."
+    "versionCode":  49,
+    "versionName":  "2.5.4",
+    "apkFileName":  "ShopeeLiveAutoXu_v2.5.4.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.4/ShopeeLiveAutoXu_v2.5.4.apk",
+    "sha256":  "5ed52f8e412f34b868315f1917478985fa6d27f757355c88c2e7f60ef6091a7b",
+    "sizeBytes":  78393,
+    "changelog":  "v2.5.4: (1) Dua canh bao \u0027Cham lan nua de thoat\u0027 len truoc PRIORITY 3 va chan bam Back nham tren Video/Live khi hien the san pham noi (sua triet de loi suyt thoat Shopee luc 08:01); (2) Tu bam bieu tuong \u00271 CLICK NHAN QUA NGAY\u0027 tren bang Uu dai Shopee Xu de lam not cac luot 1CLICK con lai; (3) Mo rong nhan dien \u0027Luot SP 30s\u0027 va tu tang cooldown 30 phut neu khong co banner sau 2 lan quet (tranh giat khoi Video moi 5 phut)."
 }
