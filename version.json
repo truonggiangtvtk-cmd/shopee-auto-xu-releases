@@ -1,9 +1,9 @@
 {
-    "versionCode":  51,
-    "versionName":  "2.5.6",
-    "apkFileName":  "ShopeeLiveAutoXu_v2.5.6.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.6/ShopeeLiveAutoXu_v2.5.6.apk",
-    "sha256":  "16eba2be522bbd031342053bb82c6ff34f67af747a178a91e640947898339477",
-    "sizeBytes":  78391,
-    "changelog":  "v2.5.6: Reset bo dem cuon (boardScrollCount) khi mo trang \u00271 CLICK NHAN QUA NGAY\u0027 de quet du trang 1CLICK thay vi thoat som, kem log chan doan chi tiet trang 1CLICK."
+    "versionCode":  52,
+    "versionName":  "2.5.7",
+    "apkFileName":  "ShopeeLiveAutoXu_v2.5.7.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.7/ShopeeLiveAutoXu_v2.5.7.apk",
+    "sha256":  "f64c123cf14932f79faab51dd4f8ab73c5a0339ac4f386ad10b25d7a4d33aeba",
+    "sizeBytes":  78392,
+    "changelog":  "v2.5.7: Sua triet de loi treo popup Chuc Mung 100 Shopee Xu (1CLICK): tu tim dung nut X xanh o goc tren phai the modal (956,707 tren MIX 3, tu co gian moi may thay vi bam lech 907,702) va tu leo thang bam vung toi/Back neu chua dong; bo sung log toa do cho performTapAt."
 }
