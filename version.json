@@ -1,9 +1,9 @@
 {
-    "versionCode":  52,
-    "versionName":  "2.5.7",
-    "apkFileName":  "ShopeeLiveAutoXu_v2.5.7.apk",
-    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.7/ShopeeLiveAutoXu_v2.5.7.apk",
-    "sha256":  "f64c123cf14932f79faab51dd4f8ab73c5a0339ac4f386ad10b25d7a4d33aeba",
-    "sizeBytes":  78392,
-    "changelog":  "v2.5.7: Sua triet de loi treo popup Chuc Mung 100 Shopee Xu (1CLICK): tu tim dung nut X xanh o goc tren phai the modal (956,707 tren MIX 3, tu co gian moi may thay vi bam lech 907,702) va tu leo thang bam vung toi/Back neu chua dong; bo sung log toa do cho performTapAt."
+    "versionCode":  53,
+    "versionName":  "2.5.8",
+    "apkFileName":  "ShopeeLiveAutoXu_v2.5.8.apk",
+    "downloadUrl":  "https://github.com/truonggiangtvtk-cmd/shopee-auto-xu-releases/releases/download/v2.5.8/ShopeeLiveAutoXu_v2.5.8.apk",
+    "sha256":  "ed425f8c6703caf5287b627d9521429c1a9505a87426073cb7003f54a03c6d0b",
+    "sizeBytes":  82488,
+    "changelog":  "v2.5.8: Tu dong phat hien phim Drama da kich danh sach (VD Tap 59/59) hoac ket tap sau khi vuot, tu bam nut \u0027\u003c\u0027 goc tren trai thoat ra ngoai roi mo lai tab Drama \u0026 chon phim moi de tiep tuc nhan xu."
 }
